@@ -2,8 +2,6 @@
 
 [![CI](https://github.com/shunmiyaaaa/gacha-battler-portfolio/actions/workflows/ci.yml/badge.svg)](https://github.com/shunmiyaaaa/gacha-battler-portfolio/actions/workflows/ci.yml)
 
-[ブラウザで遊ぶ（CPU対戦は登録不要）](https://gacha-battler.com/)
-
 スマホで遊べる1対1のカードゲームを題材に、静的ファイルの配信、対戦の公平性を守るテスト、CIでのテスト選択について紹介します。
 
 | 課題 | 設計と検証方法 |
