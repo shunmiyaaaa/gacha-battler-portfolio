@@ -14,7 +14,7 @@ locals {
 }
 
 resource "aws_cloudfront_response_headers_policy" "site" {
-  name = "gacha-battler-${var.environment}-security"
+  name = "card-game-${var.environment}-security"
 
   security_headers_config {
     content_security_policy {

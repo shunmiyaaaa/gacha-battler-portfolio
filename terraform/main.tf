@@ -6,7 +6,7 @@ locals {
 }
 
 resource "aws_s3_bucket" "site" {
-  bucket_prefix = "gacha-battler-${var.environment}-"
+  bucket_prefix = "card-game-${var.environment}-"
   force_destroy = false
 }
 
@@ -29,13 +29,13 @@ resource "aws_s3_bucket_ownership_controls" "site" {
 resource "aws_s3_object" "health" {
   bucket        = aws_s3_bucket.site.id
   key           = local.health_key
-  content       = jsonencode({ service = "gacha-battler", status = "ok" })
+  content       = jsonencode({ service = "card-game", status = "ok" })
   content_type  = "application/json"
   cache_control = "no-store"
 }
 
 resource "aws_cloudfront_origin_access_control" "site" {
-  name                              = "gacha-battler-${var.environment}-s3"
+  name                              = "card-game-${var.environment}-s3"
   origin_access_control_origin_type = "s3"
   signing_behavior                  = "always"
   signing_protocol                  = "sigv4"
@@ -44,7 +44,7 @@ resource "aws_cloudfront_origin_access_control" "site" {
 resource "aws_cloudfront_distribution" "site" {
   enabled             = true
   is_ipv6_enabled     = true
-  comment             = "gacha-battler ${var.environment}"
+  comment             = "card-game ${var.environment}"
   price_class         = "PriceClass_200"
   default_root_object = "index.html"
 

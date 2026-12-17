@@ -1,3 +1,4 @@
+# 公開用の構成例にローカルの設定や実行結果を含めない
 .terraform/
 *.tfstate*
 *.tfplan
