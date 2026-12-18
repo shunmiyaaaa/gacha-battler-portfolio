@@ -1,6 +1,6 @@
 # 対戦型カードゲームの開発事例｜Terraform・自動テスト・GitHub Actions
 
-[![CI](https://github.com/shunmiyaaaa/gacha-battler-portfolio/actions/workflows/ci.yml/badge.svg)](https://github.com/shunmiyaaaa/gacha-battler-portfolio/actions/workflows/ci.yml)
+[CIの設定を見る](.github/workflows/ci.yml)
 
 スマホで遊べる1対1のカードゲームを題材に、静的ファイルの配信、対戦の公平性を守るテスト、CIでのテスト選択について紹介します。
 
